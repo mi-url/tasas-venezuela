@@ -1,29 +1,29 @@
 {
-  "actualizado": "2026-12-06T19:47:07+00:00",
+  "actualizado": "2026-12-06T20:17:08+00:00",
   "ves_por_usdt_mercado": {
-    "ves_por_usdt": "1084.00000000",
+    "ves_por_usdt": "1083.22450000",
     "muestras": 10,
-    "minimo": "1082.50000000",
+    "minimo": "1083.00100000",
     "maximo": "1086.00000000",
-    "dispersion_pct": "0.3229",
+    "dispersion_pct": "0.2769",
     "fuente": "binance-p2p",
     "metodo": "mediana de los 10 primeros anuncios que aceptan 100 dólares en bolívares",
-    "monto_bs": "108410",
+    "monto_bs": "108400",
     "compra": {
-      "ves_por_usdt": "1088.09950000",
+      "ves_por_usdt": "1087.74400000",
       "muestras": 10,
-      "minimo": "1087.99900000",
-      "maximo": "1088.90000000",
-      "dispersion_pct": "0.0828"
+      "minimo": "1086.50000000",
+      "maximo": "1088.00000000",
+      "dispersion_pct": "0.1379"
     },
-    "obtenido": "2026-12-06T19:47:07+00:00"
+    "obtenido": "2026-12-06T20:17:08+00:00"
   },
   "ves_por_usd_bcv": {
     "ves_por_usd": "936.35180000",
     "fuente": "bcv.org.ve",
     "fecha_valor": "2026-12-07",
     "obtenido": "2026-12-04T21:47:08+00:00",
-    "consultado": "2026-12-06T19:47:07+00:00",
+    "consultado": "2026-12-06T20:17:08+00:00",
     "publicado_visto": "2026-12-04T21:47:08+00:00",
     "no_estaba_a_las": "2026-12-04T21:17:09+00:00",
     "visto_por": "bcv.org.ve",
@@ -35,7 +35,7 @@
     "fuente": "bcv.org.ve",
     "fecha_valor": "2026-12-07",
     "obtenido": "2026-12-04T21:47:08+00:00",
-    "consultado": "2026-12-06T19:47:07+00:00",
+    "consultado": "2026-12-06T20:17:08+00:00",
     "publicado_visto": "2026-12-04T21:47:08+00:00",
     "no_estaba_a_las": "2026-12-04T21:17:09+00:00",
     "visto_por": "bcv.org.ve",
@@ -58,14 +58,14 @@
   },
   "criptomonedas": {
     "usd_por": {
-      "BTC": "46331",
-      "USDT": "0.99933"
+      "BTC": "46672",
+      "USDT": "0.999301"
     },
     "por_usd": {
-      "BTC": "0.000021583821",
-      "USDT": "1.000670449201"
+      "BTC": "0.000021426123",
+      "USDT": "1.000699488943"
     },
     "fuente": "coingecko",
-    "obtenido": "2026-12-06T19:47:07+00:00"
+    "obtenido": "2026-12-06T20:17:08+00:00"
   }
 }
