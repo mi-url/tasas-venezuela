@@ -1,22 +1,22 @@
 {
-  "actualizado": "2026-12-06T04:17:10+00:00",
+  "actualizado": "2026-12-06T04:47:09+00:00",
   "ves_por_usdt_mercado": {
-    "ves_por_usdt": "1087.29500000",
+    "ves_por_usdt": "1085.82500000",
     "muestras": 10,
-    "minimo": "1085.65000000",
-    "maximo": "1088.00100000",
-    "dispersion_pct": "0.2162",
+    "minimo": "1085.00000000",
+    "maximo": "1088.00000000",
+    "dispersion_pct": "0.2763",
     "fuente": "binance-p2p",
     "metodo": "mediana de los 10 primeros anuncios que aceptan 100 dólares en bolívares",
-    "monto_bs": "108625",
+    "monto_bs": "108730",
     "compra": {
-      "ves_por_usdt": "1095.05000000",
+      "ves_por_usdt": "1096.69500000",
       "muestras": 10,
       "minimo": "1093.00000000",
-      "maximo": "1097.49500000",
-      "dispersion_pct": "0.4105"
+      "maximo": "1097.45000000",
+      "dispersion_pct": "0.4058"
     },
-    "obtenido": "2026-12-06T04:17:10+00:00"
+    "obtenido": "2026-12-06T04:47:09+00:00"
   },
   "ves_por_usd_bcv": {
     "ves_por_usd": "936.35180000",
@@ -58,14 +58,14 @@
   },
   "criptomonedas": {
     "usd_por": {
-      "BTC": "44077",
-      "USDT": "0.999148"
+      "BTC": "44090",
+      "USDT": "0.999183"
     },
     "por_usd": {
-      "BTC": "0.000022687569",
-      "USDT": "1.000852726523"
+      "BTC": "0.000022680880",
+      "USDT": "1.000817668035"
     },
     "fuente": "coingecko",
-    "obtenido": "2026-12-06T04:17:10+00:00"
+    "obtenido": "2026-12-06T04:47:09+00:00"
   }
 }
