@@ -1,29 +1,29 @@
 {
-  "actualizado": "2026-12-17T10:47:08+00:00",
+  "actualizado": "2026-12-17T11:17:09+00:00",
   "ves_por_usdt_mercado": {
-    "ves_por_usdt": "1056.80850000",
+    "ves_por_usdt": "1056.60000000",
     "muestras": 10,
-    "minimo": "1056.30000000",
+    "minimo": "1056.00100000",
     "maximo": "1076.00000000",
-    "dispersion_pct": "1.8641",
+    "dispersion_pct": "1.8928",
     "fuente": "binance-p2p",
     "metodo": "mediana de los 10 primeros anuncios que aceptan 100 dólares en bolívares",
-    "monto_bs": "105614",
+    "monto_bs": "105681",
     "compra": {
-      "ves_por_usdt": "1060.70000000",
+      "ves_por_usdt": "1061.99850000",
       "muestras": 10,
       "minimo": "1060.00000000",
-      "maximo": "1061.99000000",
-      "dispersion_pct": "0.1876"
+      "maximo": "1062.00000000",
+      "dispersion_pct": "0.1883"
     },
-    "obtenido": "2026-12-17T10:47:08+00:00"
+    "obtenido": "2026-12-17T11:17:09+00:00"
   },
   "ves_por_usd_bcv": {
     "ves_por_usd": "939.91510000",
     "fuente": "bcv.org.ve",
     "fecha_valor": "2026-12-17",
     "obtenido": "2026-12-16T20:17:20+00:00",
-    "consultado": "2026-12-17T02:17:10+00:00",
+    "consultado": "2026-12-17T11:17:09+00:00",
     "publicado_visto": "2026-12-16T20:17:20+00:00",
     "no_estaba_a_las": "2026-12-16T19:47:11+00:00",
     "visto_por": "bcv.org.ve",
@@ -35,7 +35,7 @@
     "fuente": "bcv.org.ve",
     "fecha_valor": "2026-12-17",
     "obtenido": "2026-12-16T20:17:20+00:00",
-    "consultado": "2026-12-17T02:17:10+00:00",
+    "consultado": "2026-12-17T11:17:09+00:00",
     "publicado_visto": "2026-12-16T20:17:20+00:00",
     "no_estaba_a_las": "2026-12-16T19:47:11+00:00",
     "visto_por": "bcv.org.ve",
@@ -58,14 +58,14 @@
   },
   "criptomonedas": {
     "usd_por": {
-      "BTC": "45432",
-      "USDT": "0.999144"
+      "BTC": "45665",
+      "USDT": "0.999139"
     },
     "por_usd": {
-      "BTC": "0.000022010917",
-      "USDT": "1.000856733364"
+      "BTC": "0.000021898609",
+      "USDT": "1.000861741960"
     },
     "fuente": "coingecko",
-    "obtenido": "2026-12-17T10:47:08+00:00"
+    "obtenido": "2026-12-17T11:17:09+00:00"
   }
 }
