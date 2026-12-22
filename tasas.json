@@ -1,43 +1,43 @@
 {
-  "actualizado": "2026-12-22T20:47:12+00:00",
+  "actualizado": "2026-12-22T21:17:27+00:00",
   "ves_por_usdt_mercado": {
-    "ves_por_usdt": "1086.59150000",
+    "ves_por_usdt": "1089.00000000",
     "muestras": 10,
-    "minimo": "1086.11700000",
-    "maximo": "1088.80000000",
-    "dispersion_pct": "0.2469",
+    "minimo": "1088.64000000",
+    "maximo": "1089.55000000",
+    "dispersion_pct": "0.0836",
     "fuente": "binance-p2p",
     "metodo": "mediana de los 10 primeros anuncios que aceptan 100 dólares en bolívares",
-    "monto_bs": "108663",
+    "monto_bs": "108659",
     "compra": {
-      "ves_por_usdt": "1091.94500000",
+      "ves_por_usdt": "1093.50000000",
       "muestras": 10,
-      "minimo": "1088.60000000",
-      "maximo": "1092.00000000",
-      "dispersion_pct": "0.3114"
+      "minimo": "1092.99900000",
+      "maximo": "1093.98000000",
+      "dispersion_pct": "0.0897"
     },
-    "obtenido": "2026-12-22T20:47:12+00:00"
+    "obtenido": "2026-12-22T21:17:27+00:00"
   },
   "ves_por_usd_bcv": {
-    "ves_por_usd": "948.46380000",
+    "ves_por_usd": "948.96640000",
     "fuente": "bcv.org.ve",
-    "fecha_valor": "2026-12-22",
-    "obtenido": "2026-12-21T20:47:13+00:00",
-    "consultado": "2026-12-22T20:47:12+00:00",
-    "publicado_visto": "2026-12-21T20:47:13+00:00",
-    "no_estaba_a_las": "2026-12-21T20:17:12+00:00",
+    "fecha_valor": "2026-12-23",
+    "obtenido": "2026-12-22T21:17:27+00:00",
+    "consultado": "2026-12-22T21:17:27+00:00",
+    "publicado_visto": "2026-12-22T21:17:27+00:00",
+    "no_estaba_a_las": "2026-12-22T20:47:12+00:00",
     "visto_por": "bcv.org.ve",
     "respaldo": false,
     "contrastada": null
   },
   "ves_por_eur_bcv": {
-    "valor": "1015.20719760",
+    "valor": "1015.76414489",
     "fuente": "bcv.org.ve",
-    "fecha_valor": "2026-12-22",
-    "obtenido": "2026-12-21T20:47:13+00:00",
-    "consultado": "2026-12-22T20:47:12+00:00",
-    "publicado_visto": "2026-12-21T20:47:13+00:00",
-    "no_estaba_a_las": "2026-12-21T20:17:12+00:00",
+    "fecha_valor": "2026-12-23",
+    "obtenido": "2026-12-22T21:17:27+00:00",
+    "consultado": "2026-12-22T21:17:27+00:00",
+    "publicado_visto": "2026-12-22T21:17:27+00:00",
+    "no_estaba_a_las": "2026-12-22T20:47:12+00:00",
     "visto_por": "bcv.org.ve",
     "respaldo": false
   },
@@ -58,14 +58,14 @@
   },
   "criptomonedas": {
     "usd_por": {
-      "BTC": "46691",
-      "USDT": "0.999067"
+      "BTC": "47434",
+      "USDT": "0.999082"
     },
     "por_usd": {
-      "BTC": "0.000021417404",
-      "USDT": "1.000933871302"
+      "BTC": "0.000021081924",
+      "USDT": "1.000918843498"
     },
     "fuente": "coingecko",
-    "obtenido": "2026-12-22T20:47:12+00:00"
+    "obtenido": "2026-12-22T21:17:27+00:00"
   }
 }
